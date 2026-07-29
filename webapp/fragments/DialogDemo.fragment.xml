@@ -1,0 +1,45 @@
+<core:FragmentDefinition  xmlns:html="http://www.w3.org/1999/xhtml" xmlns:core="sap.ui.core"  xmlns="sap.m">
+<Dialog id="d1" title="Product Details">
+    <VBox id="V1">
+        <Table id="t1" items="{product_details>/Products}">
+            <headerToolbar>
+                <Toolbar id="t2">
+                <content>
+                    <Title id="T3" text="Products"></Title>
+                </content>
+                </Toolbar>
+            </headerToolbar>
+            <columns>
+            <Column id="c2">
+            <Text id="T4" text="Product"></Text>
+            </Column>
+            <Column id="c3">
+            <Text id="T5" text="Supplier"></Text>
+            </Column>
+            <Column id="c4">
+            <Text id="T6" text="Status"></Text>
+            </Column>
+            <Column id="c5">
+            <Text id="T7" text="Weight"></Text>
+            </Column>
+            <Column id="c6">
+            <Text id="T8" text="Price"></Text>
+            </Column>
+            </columns>
+            <items>
+            <ColumnListItem id="c1">
+                <cells>
+                    <Text id="t9" text="{product_details>ProductName}"></Text>
+                    <Text id="t10" text="{product_details>ShipperName}"></Text>
+                    <Text id="t11" text="{product_details>Status}"></Text>
+                    <Text id="t12" text="{product_details>Quantity}"></Text>
+                    <Text id="t13" text="{product_details>ExtendedPrice}"></Text>
+                </cells>
+            </ColumnListItem>
+            </items>
+        </Table>
+        <Text id="_IDGenText11" text="Welcome,{dialogmodels>/name}"></Text>
+        <Button id="b1" text="CloseDialog" press="onClose"></Button>
+    </VBox>
+</Dialog>
+</core:FragmentDefinition>

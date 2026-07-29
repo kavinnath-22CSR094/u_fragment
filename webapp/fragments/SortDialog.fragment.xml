@@ -1,0 +1,21 @@
+<core:FragmentDefinition
+
+    xmlns="sap.m"
+
+    xmlns:core="sap.ui.core">
+
+    <ViewSettingsDialog id="v1"
+
+        confirm="handleSortDialogConfirm">
+
+        <sortItems>
+
+            <ViewSettingsItem id="v20" text="Employee Id" key="EmpId" selected="true" />
+
+            <ViewSettingsItem id="v3" text="Employee Name" key="EmpName" />
+
+        </sortItems>
+
+    </ViewSettingsDialog>
+
+</core:FragmentDefinition>
